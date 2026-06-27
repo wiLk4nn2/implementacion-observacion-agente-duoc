@@ -1,0 +1,1 @@
+pypdf langchain langchain-openai langchain-community langchain-text-splitters faiss-cpu openai langgraph streamlit pandas matplotlib

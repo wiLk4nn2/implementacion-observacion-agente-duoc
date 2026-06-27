@@ -1,0 +1,25 @@
+timestamp,consulta,herramienta_usada,latencia_s,tokens_estimados,error,respuesta_exitosa
+2026-06-13 02:24:59,¿Qué pasa si repruebo una asignatura por tercera vez?,,6.068,110,,True
+2026-06-13 02:25:07,¿Y si es la segunda vez que la repruebo?,,7.274,109,,True
+2026-06-13 02:25:55,Resume eso en puntos clave,,48.725,121,,True
+2026-06-13 02:25:56,¿Dónde está el casino más cercano a la sede?,,1.099,43,,True
+2026-06-13 02:26:09,¿Cuáles son los requisitos para titularse?,,12.562,182,,True
+2026-06-13 02:26:57,¿Cuántas inasistencias puedo tener antes de reprobar?,,48.331,137,,True
+2026-06-13 02:31:55,¿Qué pasa si repruebo una asignatura por tercera vez?,buscar_reglamento,3.595,92,,True
+2026-06-13 02:31:59,¿Y si es la segunda vez que la repruebo?,buscar_reglamento,4.288,104,,True
+2026-06-13 02:32:04,Resume eso en puntos clave,buscar_reglamento,5.201,126,,True
+2026-06-13 02:32:05,¿Dónde está el casino más cercano a la sede?,buscar_reglamento,1.054,41,,True
+2026-06-13 02:33:01,¿Cuáles son los requisitos para titularse?,buscar_reglamento,56.102,181,,True
+2026-06-13 02:33:05,¿Cuántas inasistencias puedo tener antes de reprobar?,buscar_reglamento,4.045,86,,True
+2026-06-13 02:38:54,¿Qué pasa si repruebo una asignatura por tercera vez?,buscar_reglamento,3.633,95,,True
+2026-06-13 02:38:58,¿Y si es la segunda vez que la repruebo?,buscar_reglamento,3.921,94,,True
+2026-06-13 02:39:03,Resume eso en puntos clave,buscar_reglamento,4.445,134,,True
+2026-06-13 02:39:04,¿Dónde está el casino más cercano a la sede?,buscar_reglamento,1.201,41,,True
+2026-06-13 02:39:58,¿Cuáles son los requisitos para titularse?,ninguna,54.226,10,"Error code: 429 - {'error': {'code': 'RateLimitReached', 'message': 'Rate limit of 50 per 86400s exceeded for UserByModelByDay. Please wait 85495 seconds before retrying.', 'details': 'Rate limit of 50 per 86400s exceeded for UserByModelByDay. Please wait 85495 seconds before retrying.'}}",False
+2026-06-13 02:39:59,¿Cuántas inasistencias puedo tener antes de reprobar?,ninguna,1.421,13,"Error code: 429 - {'error': {'code': 'RateLimitReached', 'message': 'Rate limit of 50 per 86400s exceeded for UserByModelByDay. Please wait 85494 seconds before retrying.', 'details': 'Rate limit of 50 per 86400s exceeded for UserByModelByDay. Please wait 85494 seconds before retrying.'}}",False
+2026-06-27 23:24:56,¿Qué pasa si repruebo una asignatura por tercera vez?,buscar_reglamento,4.029,90,,True
+2026-06-27 23:25:00,¿Y si es la segunda vez que la repruebo?,buscar_reglamento,4.41,86,,True
+2026-06-27 23:25:06,Resume eso en puntos clave,buscar_reglamento,5.581,139,,True
+2026-06-27 23:25:07,¿Dónde está el casino más cercano a la sede?,buscar_reglamento,1.037,37,,True
+2026-06-27 23:26:01,¿Cuáles son los requisitos para titularse?,buscar_reglamento,54.013,183,,True
+2026-06-27 23:26:05,¿Cuántas inasistencias puedo tener antes de reprobar?,buscar_reglamento,4.429,81,,True
