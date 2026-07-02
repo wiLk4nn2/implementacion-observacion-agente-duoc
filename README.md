@@ -28,25 +28,6 @@ ISY0101 — Ingeniería de Soluciones con IA.
 
 ---
 
-## Estructura del proyecto
-
-observabilidad-agente-duoc/
-├── README.md
-├── requirements.txt
-├── agente_observabilidad.ipynb   ← Agente EP2 + capa de observabilidad
-├── dashboard.py                  ← Dashboard Streamlit de monitoreo
-├── docs/
-│   └── reglamento_academico_duoc.pdf
-├── evidencia/
-│   ├── dashboard_completo.png
-│   ├── grafico_latencia.png
-│   ├── grafico_herramientas.png
-│   └── anomalias.png
-├── agent_metrics.csv             ← Métricas generadas por el agente
-└── agent_logs.log                ← Logs de ejecución
-
----
-
 ## Cómo ejecutar
 
 ### Paso 1 — Generar métricas ejecutando el agente
